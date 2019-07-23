@@ -1,1 +1,3 @@
-Welcome to the rattle wiki!
+Welcome to the Rattle wiki!
+
+Here you will find articles explaining how you can run this app on your phone, and understand how the app works.
