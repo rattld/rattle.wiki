@@ -1,4 +1,4 @@
-Glad you asked. And right off the top let me tell you - it does **not** actually rattle 😬
+Glad you asked. And right off the top let me tell you - it does **_not_** actually rattle 😬
 
 ## Screens
 
@@ -27,3 +27,13 @@ The first time you open this tab you will be surprised to *hear* your phone gree
 ### Navigation
 
 We utilized the [react native navigation](https://facebook.github.io/react-native/docs/navigation) solution within our app. Not only did we make this decision during our planning phase, the [expo-cli](https://docs.expo.io/versions/latest/workflow/expo-cli/) init command can create a "tabs" project which has a few screen navigations already wired up for you! Truth be told, this was how we initially learned to use react native navigation while heavily consulting the documentation 😀 
+
+### Styling
+
+React Native uses a css-in-js approach to styling components. The gist: 
+* use the same CSS property but instead of kebab-case you camel-case 
+  * e.g. `backgroundColor` instead of `background-color`
+* pass an object of `<css_property>:<value>` to the `style` prop of react-native components to apply
+* [unitless dimensions](https://facebook.github.io/react-native/docs/height-and-width)
+* [EVERYTHING IS FLEXBOX](https://facebook.github.io/react-native/docs/flexbox)
+* and [more](https://facebook.github.io/react-native/docs/style)
