@@ -24,7 +24,7 @@ Once this step is complete you should have a new tab automatically open in your 
 
 Open the Expo client app you downloaded from the Google Play Store. Select the option to scan a QR code and point your camera at the Metro Bundler QR code. As soon as Expo reads the QR code you will notice both the Metro Bundler and your phone giving you messages "building JavaScript bundle" or "downloading JavaScript bundle" - this is good!
 
-![Android building](https://github.com/rattld/rattle/blob/master/assets/wiki/adroid_building.png)
+![Android building](https://github.com/rattld/rattle/blob/master/assets/wiki/android_building.png)
 
 ### iOS Users
 
