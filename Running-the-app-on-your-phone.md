@@ -41,4 +41,4 @@ Give it a moment and the app should appear on your phone! Because we selected `t
 
 # Now celebrate!
 
-And head over to [What the heck does it do?]()
+And head over to [What the heck does it do?](https://github.com/rattld/rattle/wiki/What-the-heck-does-it-do%3F)
