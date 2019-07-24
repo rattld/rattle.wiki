@@ -36,3 +36,9 @@ Open your phone Camera app and point it at the Metro Bundler QR code. You should
 ### Both Users
 
 Give it a moment and the app should appear on your phone! Because we selected `tunnel` the app will have [hot reloading](https://docs.expo.io/versions/latest/workflow/development-mode/) to your phone, so you are also setup for development!
+
+
+
+# Now celebrate!
+
+And head over to [What the heck does it do?]()
