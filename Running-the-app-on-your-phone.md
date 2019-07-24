@@ -5,8 +5,10 @@ In this article you will learn how to run the Rattle app on your phone in a deve
 
 Also, make sure you've [setup](https://github.com/rattld/rattle/blob/master/README.md#setup) the project.
 
-### Let us BEGIN!
-[reference](https://docs.expo.io/versions/latest/workflow/up-and-running/)
+***
+
+### Let us...BEGIN!
+When this wiki fails you, go [here](https://docs.expo.io/versions/latest/workflow/up-and-running/) for more info.
 
 Once you have installed both the Expo client on your mobile device, and setup the project, open your terminal and navigate to your project. Now start the app with:
 
@@ -37,6 +39,8 @@ Open your phone Camera app and point it at the Metro Bundler QR code. You should
 
 Give it a moment and the app should appear on your phone! Because we selected `tunnel` the app will have [hot reloading](https://docs.expo.io/versions/latest/workflow/development-mode/) to your phone, so you are also setup for development!
 
+
+***
 
 
 # Now celebrate!
